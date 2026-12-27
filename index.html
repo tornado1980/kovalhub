@@ -1,0 +1,1043 @@
+ <!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KovalHub — Tools for Business &amp; Creators</title>
+  <meta name="description" content="Gateway to KovalHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+  <style>
+    :root {
+      --bg: #fcfdff;
+      --bg-soft: #eef2f8;
+      --card: #ffffff;
+      --card-hover: #ffffff;
+      --text: #0b1220;
+      --muted: #3b475c;
+      --border: rgba(11, 18, 32, 0.16);
+      --blue: #2563eb;
+      --cyan: #06b6d4;
+      --teal-green: #10b981;
+      --purple: #7c3aed;
+      --yellow: #facc15;
+      --pill-bg: rgba(37, 99, 235, 0.1);
+      --shadow: 0 18px 42px rgba(11, 18, 32, 0.09);
+      --ambient-opacity: 0.22;
+      --backdrop: rgba(11, 18, 32, 0.45);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0f1a;
+      --bg-soft: #131a2e;
+      --card: rgba(19, 26, 46, 0.9);
+      --card-hover: rgba(27, 37, 64, 0.98);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(248, 250, 252, 0.16);
+      --blue: #3b82f6;
+      --cyan: #22d3ee;
+      --teal-green: #34d399;
+      --purple: #a78bfa;
+      --yellow: #facc15;
+      --pill-bg: rgba(59, 130, 246, 0.18);
+      --shadow: 0 22px 52px rgba(0, 0, 0, 0.42);
+      --ambient-opacity: 0.34;
+      --backdrop: rgba(3, 6, 14, 0.68);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: clip;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .ambient-bg {
+      position: fixed;
+      inset: -18%;
+      z-index: -1;
+      pointer-events: none;
+      filter: blur(78px);
+      opacity: var(--ambient-opacity);
+      transition: opacity 0.3s ease;
+    }
+
+    .ambient-blob {
+      position: absolute;
+      border-radius: 999px;
+      will-change: transform;
+    }
+
+    .blob-1 {
+      width: 56vw;
+      height: 56vw;
+      top: -8%;
+      left: -10%;
+      background: radial-gradient(circle, var(--blue), transparent 68%);
+      animation: driftA 24s ease-in-out infinite alternate;
+    }
+
+    .blob-2 {
+      width: 52vw;
+      height: 52vw;
+      top: 12%;
+      right: -14%;
+      background: radial-gradient(circle, var(--purple), transparent 68%);
+      animation: driftB 29s ease-in-out infinite alternate;
+    }
+
+    .blob-3 {
+      width: 58vw;
+      height: 58vw;
+      bottom: -18%;
+      left: 18%;
+      background: radial-gradient(circle, var(--teal-green), transparent 66%);
+      animation: driftA 33s ease-in-out -9s infinite alternate-reverse;
+    }
+
+    .blob-4 {
+      width: 40vw;
+      height: 40vw;
+      top: 44%;
+      left: 42%;
+      background: radial-gradient(circle, var(--yellow), transparent 70%);
+      animation: driftB 21s ease-in-out -5s infinite alternate;
+    }
+
+    @keyframes driftA {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(6vw, 4vh, 0) scale(1.08); }
+      100% { transform: translate3d(-4vw, 7vh, 0) scale(0.96); }
+    }
+
+    @keyframes driftB {
+      0% { transform: translate3d(0, 0, 0) scale(1.02); }
+      50% { transform: translate3d(-7vw, 5vh, 0) scale(0.94); }
+      100% { transform: translate3d(4vw, -6vh, 0) scale(1.07); }
+    }
+
+    @keyframes cardEnter {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ambient-blob { animation: none; }
+      .card { animation: none !important; }
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+ .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 15px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.18rem;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--blue), var(--yellow), var(--teal-green));
+      box-shadow: 0 0 14px rgba(37, 99, 235, 0.35);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--bg-soft);
+    }
+
+    .lang-btn, .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 2px 8px rgba(11, 18, 32, 0.14);
+    }
+
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      padding: 7px 14px;
+    }
+
+    .theme-btn:hover { border-color: var(--purple); }
+
+    .hero {
+      text-align: center;
+      padding: 64px 0 34px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(11, 18, 32, 0.06);
+    }
+
+    h1 {
+      font-size: clamp(2.05rem, 5vw, 3.3rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin: 0 auto 16px;
+      background: linear-gradient(120deg, var(--text) 20%, var(--blue) 60%, var(--purple) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.14rem);
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 28px 0 34px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--blue);
+      background: var(--pill-bg);
+    }
+
+    .section-block { margin-bottom: 42px; }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      --mx: 50%;
+      --my: 20%;
+      --spot: rgba(37, 99, 235, 0.14);
+      position: relative;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+ display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow);
+      animation: cardEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(320px circle at var(--mx) var(--my), var(--spot), transparent 72%);
+      transition: opacity 0.22s ease;
+    }
+
+    .card:hover::after { opacity: 1; }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--grad, linear-gradient(90deg, var(--blue), var(--cyan)));
+      z-index: 1;
+    }
+
+    .card > * { position: relative; z-index: 2; }
+
+    .card[data-accent="copywriter"] {
+      --grad: linear-gradient(90deg, var(--blue), var(--cyan));
+      --btn-bg: linear-gradient(135deg, var(--blue), var(--cyan));
+      --btn-color: #ffffff;
+      --btn-border: transparent;
+      --tag-bg: rgba(37, 99, 235, 0.12);
+      --tag-color: var(--blue);
+      --spot: rgba(6, 182, 212, 0.18);
+    }
+
+    .card[data-accent="lovwall"] {
+      --grad: linear-gradient(90deg, #111827, var(--yellow), #ffffff);
+      --btn-bg: #111827;
+      --btn-color: #ffffff;
+      --btn-border: 1px solid var(--yellow);
+      --tag-bg: rgba(17, 24, 39, 0.12);
+      --tag-color: #111827;
+      --spot: rgba(250, 204, 21, 0.22);
+    }
+
+    .card[data-accent="contract"] {
+      --grad: linear-gradient(90deg, var(--blue), var(--purple));
+      --btn-bg: linear-gradient(135deg, var(--blue), var(--purple));
+      --btn-color: #ffffff;
+      --btn-border: transparent;
+      --tag-bg: rgba(124, 58, 237, 0.13);
+      --tag-color: var(--purple);
+      --spot: rgba(124, 58, 237, 0.18);
+    }
+
+    .card[data-accent="scontracts"] {
+      --grad: linear-gradient(90deg, var(--cyan), var(--teal-green));
+      --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green));
+      --btn-color: #ffffff;
+      --btn-border: transparent;
+      --tag-bg: rgba(16, 185, 129, 0.14);
+      --tag-color: #0f766e;
+      --spot: rgba(16, 185, 129, 0.2);
+    }
+
+    [data-theme="dark"] .card[data-accent="lovwall"] {
+      --tag-bg: rgba(250, 204, 21, 0.16);
+      --tag-color: var(--yellow);
+      --btn-bg: #ffffff;
+      --btn-color: #111827;
+      --btn-border: 2px solid var(--yellow);
+    }
+
+    [data-theme="dark"] .card[data-accent="scontracts"] {
+      --tag-color: var(--teal-green);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      background: var(--card-hover);
+      border-color: color-mix(in srgb, var(--purple) 45%, var(--border));
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--tag-bg, var(--pill-bg));
+      color: var(--tag-color, var(--blue));
+    }
+
+    .status {
+      font-size: 0.8rem;
+      color: #047857;
+      font-weight: 700;
+    }
+
+    [data-theme="dark"] .status { color: #34d399; }
+
+    .card h3 {
+      font-size: 1.28rem;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .domain-hint {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      opacity: 0.92;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 11px 19px;
+ border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--btn-color, #ffffff);
+      background: var(--btn-bg, linear-gradient(135deg, var(--blue), var(--cyan)));
+      border: var(--btn-border, none);
+      box-shadow: 0 8px 18px rgba(11, 18, 32, 0.14);
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+
+    .btn:hover {
+      filter: brightness(1.05);
+      transform: translateX(2px);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      padding: 26px 0 38px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .mail-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px 6px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .mail-chip a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .mini-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: 0.18s ease;
+    }
+
+    .mini-btn:hover { border-color: var(--blue); }
+
+    .mini-btn.primary {
+      background: var(--blue);
+      color: #ffffff;
+      border-color: var(--blue);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: var(--backdrop);
+      backdrop-filter: blur(6px);
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: min(480px, 100%);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      animation: cardEnter 0.22s ease both;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .modal-head h3 { font-size: 1.2rem; }
+
+    .close-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .modal-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .field textarea { min-height: 110px; resize: vertical; }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+
+    .modal-status {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: #047857;
+      min-height: 1.2em;
+    }
+
+    [data-theme="dark"] .modal-status { color: #34d399; }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 640px) {
+      .hero { padding: 46px 0 26px; }
+ .nav { flex-wrap: wrap; }
+      .card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+    <div class="ambient-blob blob-3"></div>
+    <div class="ambient-blob blob-4"></div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>KovalHub</span>
+      </a>
+      <div class="controls">
+        <div class="lang-group" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ua">UA</button>
+        </div>
+        <button class="theme-btn" id="themeToggle">Dark theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge" data-i18n="badge">KovalHub Gateway · 4 live tools</div>
+      <h1 data-i18n="heroTitle">Direct access to your active tools</h1>
+      <p class="subtitle" data-i18n="heroSub">
+        Choose a service below to jump straight into copywriting, testimonials, or contract workflows.
+      </p>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All projects</button>
+        <button class="filter-btn" data-filter="textcraft">TextCraft</button>
+        <button class="filter-btn" data-filter="clausedesk">ClauseDesk</button>
+      </div>
+    </section>
+
+    <section class="section-block" data-section="textcraft">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">TextCraft</h2>
+          <p class="section-desc" data-i18n="tcDesc">Copywriting &amp; customer proof</p>
+        </div>
+      </div>
+      <div class="grid" id="grid-textcraft"></div>
+    </section>
+
+    <section class="section-block" data-section="clausedesk">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">ClauseDesk</h2>
+          <p class="section-desc" data-i18n="cdDesc">Contracts &amp; agreements</p>
+        </div>
+      </div>
+      <div class="grid" id="grid-clausedesk"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-meta">
+        <span><strong style="color: var(--text);">© 2026 KovalHub</strong></span>
+        <span data-i18n="footerNote">Gateway portal — checkout &amp; policies live on each service.</span>
+      </div>
+      <div class="footer-meta">
+        <div class="mail-chip">
+          <span data-i18n="supportLabel">Support:</span>
+          <a href="mailto:akruks@ukr.net" id="supportMail">akruks@ukr.net</a>
+          <button class="mini-btn" type="button" id="copyMailBtn" data-i18n="copyBtn">Copy</button>
+        </div>
+        <button class="mini-btn primary" type="button" id="openSupportModal" data-i18n="contactBtn">
+          Contact support
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="supportModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle" data-i18n="modalTitle">Message support</h3>
+        <button class="close-btn" type="button" id="closeSupportModal" aria-label="Close">×</button>
+      </div>
+      <p class="modal-sub" data-i18n="modalSub">
+        Send a quick question about any of the four services (akruks@ukr.net).
+      </p>
+      <form id="supportForm">
+        <div class="field">
+          <label for="senderEmail" data-i18n="emailLabel">Your email</label>
+          <input id="senderEmail" name="email" type="email" required placeholder="name@example.com" />
+        </div>
+        <div class="field">
+          <label for="senderMessage" data-i18n="msgLabel">Message</label>
+ <textarea id="senderMessage" name="message" required placeholder="Which service do you need help with?"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button class="mini-btn" type="button" id="copyDraftBtn" data-i18n="copyDraftBtn">Copy text</button>
+          <button class="mini-btn primary" type="submit" id="sendSupportBtn" data-i18n="sendBtn">Send</button>
+        </div>
+        <div class="modal-status" id="modalStatus" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Optional: paste a Formspree / Web3Forms endpoint URL to deliver modal messages directly.
+    const SUPPORT_ENDPOINT = "";
+
+    const PROJECTS = [
+      {
+        group: "textcraft",
+        accent: "copywriter",
+        tag: "TextCraft",
+        status: "live",
+        url: "https://aicommercecopywriter.com",
+        domain: "aicommercecopywriter.com",
+        title: { en: "AI Commerce Copywriter", ua: "AI Commerce Copywriter" },
+        desc: {
+          en: "Generate high-converting product descriptions, titles, and store copy ready for checkout.",
+          ua: "Генерація описів товарів, заголовків і текстів для магазинів, готових до продажів."
+        }
+      },
+      {
+        group: "textcraft",
+        accent: "lovwall",
+        tag: "TextCraft",
+        status: "live",
+        url: "https://lovwall.com",
+        domain: "lovwall.com",
+        title: { en: "LovWall", ua: "LovWall" },
+        desc: {
+          en: "Collect, format, and showcase customer reviews to boost trust and conversion rates.",
+          ua: "Збір, оформлення та показ відгуків клієнтів для підвищення довіри й конверсії."
+        }
+      },
+      {
+        group: "clausedesk",
+        accent: "contract",
+        tag: "ClauseDesk",
+        status: "live",
+        url: "https://aifreelancecontract.com",
+        domain: "aifreelancecontract.com",
+        title: { en: "AI Freelance Contract", ua: "AI Freelance Contract" },
+        desc: {
+          en: "Create clear freelance agreements, scopes, and payment terms in minutes.",
+          ua: "Швидке створення договорів для фрилансу, обсягів робіт і умов оплати."
+        }
+      },
+      {
+        group: "clausedesk",
+        accent: "scontracts",
+        tag: "ClauseDesk",
+        status: "live",
+        url: "https://s-contracts.com",
+        domain: "s-contracts.com",
+        title: { en: "S Contracts", ua: "S Contracts" },
+        desc: {
+          en: "Streamlined contract templates and structured deal docs for online teams.",
+          ua: "Зручні шаблони договорів і структуровані документи для онлайн-команд."
+        }
+      }
+    ];
+
+    const I18N = {
+      en: {
+        badge: "KovalHub Gateway · 4 live tools",
+        heroTitle: "Direct access to your active tools",
+        heroSub: "Choose a service below to jump straight into copywriting, testimonials, or contract workflows.",
+        filterAll: "All projects",
+        tcDesc: "Copywriting & customer proof",
+        cdDesc: "Contracts & agreements",
+        openBtn: "Open service →",
+        statusLive: "● Live",
+        themeLight: "Light theme",
+        themeDark: "Dark theme",
+        footerNote: "Gateway portal — checkout & policies live on each service.",
+        supportLabel: "Support:",
+        copyBtn: "Copy",
+        copiedBtn: "Copied!",
+        contactBtn: "Contact support",
+        modalTitle: "Message support",
+        modalSub: "Send a quick question about any of the four services (akruks@ukr.net).",
+        emailLabel: "Your email",
+        msgLabel: "Message",
+        copyDraftBtn: "Copy text",
+        draftCopied: "Draft copied to clipboard.",
+        sendBtn: "Send",
+        sentDirect: "Sent. We will reply to your email.",
+        fallbackMail: "No form endpoint set yet — opened your mail app with the draft."
+ },
+      ua: {
+        badge: "Портал KovalHub · 4 активні сервіси",
+        heroTitle: "Прямий доступ до активних сервісів",
+        heroSub: "Оберіть потрібний інструмент, щоб перейти до текстів, відгуків або договорів.",
+        filterAll: "Усі проєкти",
+        tcDesc: "Тексти та відгуки клієнтів",
+        cdDesc: "Договори та угоди",
+        openBtn: "Відкрити сервіс →",
+        statusLive: "● Працює",
+        themeLight: "Світла тема",
+        themeDark: "Темна тема",
+        footerNote: "Портал-перехідник — оплата та політики на сайтах сервісів.",
+        supportLabel: "Підтримка:",
+        copyBtn: "Копіювати",
+        copiedBtn: "Скопійовано!",
+        contactBtn: "Написати в підтримку",
+        modalTitle: "Повідомлення в підтримку",
+        modalSub: "Швидке запитання щодо будь-якого з чотирьох сервісів (akruks@ukr.net).",
+        emailLabel: "Ваш email",
+        msgLabel: "Повідомлення",
+        copyDraftBtn: "Копіювати текст",
+        draftCopied: "Чернетку скопійовано в буфер.",
+        sendBtn: "Надіслати",
+        sentDirect: "Надіслано. Відповімо на вашу пошту.",
+        fallbackMail: "Форма ще не підключена — відкрито поштовий клієнт із чернеткою."
+      }
+    };
+
+    const savedLang = localStorage.getItem("kh_lang");
+    let currentLang = savedLang === "ua" ? "ua" : "en";
+    let currentFilter = "all";
+    let copyResetTimer = null;
+
+    function tNow() {
+      return I18N[currentLang] || I18N.en;
+    }
+
+    function render() {
+      const t = tNow();
+      document.documentElement.lang = currentLang === "ua" ? "uk" : "en";
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key]) el.textContent = t[key];
+      });
+
+      const tcGrid = document.getElementById("grid-textcraft");
+      const cdGrid = document.getElementById("grid-clausedesk");
+      tcGrid.innerHTML = "";
+      cdGrid.innerHTML = "";
+
+      const filtered = PROJECTS.filter(p => currentFilter === "all" || p.group === currentFilter);
+
+      filtered.forEach((p, idx) => {
+        const isLegal = p.group === "clausedesk";
+        const card = document.createElement("article");
+        card.className = "card";
+        card.dataset.accent = p.accent;
+        card.style.animationDelay = `${idx * 65}ms`;
+        card.innerHTML =` 
+          <div>
+            <div class="card-top">
+              <span class="tag">${p.tag}</span>
+              <span class="status">${t.statusLive}</span>
+            </div>
+            <h3>${p.title[currentLang]}</h3>
+            <p>${p.desc[currentLang]}</p>
+            <div class="domain-hint">${p.domain}</div>
+          </div>
+          <a class="btn" href="${p.url}" target="_blank" rel="noopener noreferrer">
+            ${t.openBtn}
+          </a>
+        `;
+
+        card.addEventListener("pointermove", e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+          card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+        });
+
+        (isLegal ? cdGrid : tcGrid).appendChild(card);
+      });
+
+      document.querySelector('[data-section="textcraft"]').classList.toggle("hidden", tcGrid.children.length === 0);
+      document.querySelector('[data-section="clausedesk"]').classList.toggle("hidden", cdGrid.children.length === 0);
+
+      const theme = document.documentElement.getAttribute("data-theme");
+      document.getElementById("themeToggle").textContent = theme === "dark" ? t.themeLight : t.themeDark;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === currentLang);
+      });
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentLang = btn.dataset.lang;
+        localStorage.setItem("kh_lang", currentLang);
+        render();
+      });
+    });
+ document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        render();
+      });
+    });
+
+    const savedTheme = localStorage.getItem("kh_theme") || "light";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("kh_theme", next);
+      render();
+    });
+
+    async function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return;
+      }
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+
+    const copyMailBtn = document.getElementById("copyMailBtn");
+    copyMailBtn.addEventListener("click", async () => {
+      await copyText("akruks@ukr.net");
+      const t = tNow();
+      copyMailBtn.textContent = t.copiedBtn;
+      clearTimeout(copyResetTimer);
+      copyResetTimer = setTimeout(() => {
+        copyMailBtn.textContent = tNow().copyBtn;
+      }, 1800);
+    });
+
+    const supportModal = document.getElementById("supportModal");
+    const modalStatus = document.getElementById("modalStatus");
+    const senderEmail = document.getElementById("senderEmail");
+    const senderMessage = document.getElementById("senderMessage");
+
+    function closeModal() {
+      supportModal.classList.remove("open");
+      modalStatus.textContent = "";
+    }
+
+    document.getElementById("openSupportModal").addEventListener("click", () => {
+      modalStatus.textContent = "";
+      supportModal.classList.add("open");
+      senderEmail.focus();
+    });
+
+    document.getElementById("closeSupportModal").addEventListener("click", closeModal);
+    supportModal.addEventListener("click", e => {
+      if (e.target === supportModal) closeModal();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && supportModal.classList.contains("open")) closeModal();
+    });
+
+    document.getElementById("copyDraftBtn").addEventListener("click", async () => {
+      const draft = `From: ${senderEmail.value.trim() || "-"}\n\n${senderMessage.value.trim()}`;
+      await copyText(draft);
+      modalStatus.textContent = tNow().draftCopied;
+    });
+
+    document.getElementById("supportForm").addEventListener("submit", async e => {
+      e.preventDefault();
+      const email = senderEmail.value.trim();
+      const message = senderMessage.value.trim();
+      const sendBtn = document.getElementById("sendSupportBtn");
+
+      if (SUPPORT_ENDPOINT) {
+        sendBtn.disabled = true;
+        try {
+          const res = await fetch(SUPPORT_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ email, message, source: "KovalHub" })
+          });
+          if (!res.ok) throw new Error("Request failed");
+          modalStatus.textContent = tNow().sentDirect;
+          e.target.reset();
+        } catch {
+          modalStatus.textContent = "Error sending. Use Copy text or akruks@ukr.net.";
+        } finally {
+          sendBtn.disabled = false;
+        }
+        return;
+      }
+
+      const subject = encodeURIComponent("KovalHub Support");
+      const body = encodeURIComponent(`From: ${email}\n\n${message}`);
+      window.location.href = `mailto:akruks@ukr.net?subject=${subject}&body=${body}`;
+      modalStatus.textContent = tNow().fallbackMail;
+    });
+
+    render();
+  </script>
+</body>
+</html>
