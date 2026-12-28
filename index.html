@@ -3,9 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KovalHub — Tools for Business &amp; Creators</title>
-  <meta name="description" content="Gateway to KovalHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='kh' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='45%25' stop-color='%237c3aed'/%3E%3Cstop offset='80%25' stop-color='%23ec4899'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23kh)'/%3E%3Cpath d='M21 17h8v12.5L41.5 17H51L37.5 31.5 52 47H41.2L29.5 34.2V47H21V17z' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <title>KVVHub — Tools for Business &amp; Creators</title>
+  <meta name="description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+  <link rel="canonical" href="https://www.kvvhub.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kvvhub.com/" />
+  <meta property="og:title" content="KVVHub — Tools for Business &amp; Creators" />
+  <meta property="og:description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+
+  <!-- Google Analytics (GA4): вставь свой Measurement ID вместо G-XXXXXXXXXX после деплоя
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='kh' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='45%25' stop-color='%237c3aed'/%3E%3Cstop offset='80%25' stop-color='%23ec4899'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23kh)'/%3E%3Cpath d='M18 17h7.5v13L37.5 17H47L34.2 31.5 48 47H37.8L27.5 34.8V47H18V17z' fill='%23ffffff'/%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #f8fafd;
@@ -76,67 +92,31 @@
       will-change: transform;
     }
 
-    .blob-1 {
-      width: 56vw;
-      height: 56vw;
-      top: -8%;
-      left: -10%;
-      background: radial-gradient(circle, var(--blue), transparent 68%);
-      animation: driftA 24s ease-in-out infinite alternate;
-    }
-
-    .blob-2 {
-      width: 52vw;
-      height: 52vw;
-      top: 12%;
-      right: -14%;
-      background: radial-gradient(circle, var(--purple), transparent 68%);
-      animation: driftB 29s ease-in-out infinite alternate;
-    }
-
-    .blob-3 {
-      width: 58vw;
-      height: 58vw;
-      bottom: -18%;
-      left: 18%;
-      background: radial-gradient(circle, var(--pink), transparent 66%);
-      animation: driftA 33s ease-in-out -9s infinite alternate-reverse;
-    }
-
-    .blob-4 {
-      width: 40vw;
-      height: 40vw;
-      top: 44%;
-      left: 42%;
-      background: radial-gradient(circle, var(--yellow), transparent 70%);
-      animation: driftB 21s ease-in-out -5s infinite alternate;
-    }
+    .blob-1 { width: 56vw; height: 56vw; top: -8%; left: -10%; background: radial-gradient(circle, var(--blue), transparent 68%); animation: driftA 24s ease-in-out infinite alternate; }
+    .blob-2 { width: 52vw; height: 52vw; top: 12%; right: -14%; background: radial-gradient(circle, var(--purple), transparent 68%); animation: driftB 29s ease-in-out infinite alternate; }
+ .blob-3 { width: 58vw; height: 58vw; bottom: -18%; left: 18%; background: radial-gradient(circle, var(--pink), transparent 66%); animation: driftA 33s ease-in-out -9s infinite alternate-reverse; }
+    .blob-4 { width: 40vw; height: 40vw; top: 44%; left: 42%; background: radial-gradient(circle, var(--yellow), transparent 70%); animation: driftB 21s ease-in-out -5s infinite alternate; }
 
     @keyframes driftA {
       0% { transform: translate3d(0, 0, 0) scale(1); }
       50% { transform: translate3d(6vw, 4vh, 0) scale(1.08); }
       100% { transform: translate3d(-4vw, 7vh, 0) scale(0.96); }
     }
- @keyframes driftB {
+    @keyframes driftB {
       0% { transform: translate3d(0, 0, 0) scale(1.02); }
       50% { transform: translate3d(-7vw, 5vh, 0) scale(0.94); }
       100% { transform: translate3d(4vw, -6vh, 0) scale(1.07); }
     }
-
     @keyframes cardEnter {
       from { opacity: 0; transform: translateY(14px); }
       to { opacity: 1; transform: translateY(0); }
     }
-
     @media (prefers-reduced-motion: reduce) {
       .ambient-blob { animation: none; }
       .card { animation: none !important; }
     }
 
-    .container {
-      width: min(1120px, calc(100% - 32px));
-      margin: 0 auto;
-    }
+    .container { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
 
     header {
       position: sticky;
@@ -180,11 +160,16 @@
       box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
     }
 
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+    .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .currency-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
     }
 
     .lang-group {
@@ -213,19 +198,10 @@
       box-shadow: 0 2px 8px rgba(11, 18, 32, 0.12);
     }
 
-    .theme-btn {
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      color: var(--text);
-      padding: 7px 14px;
-    }
-
+    .theme-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); padding: 7px 14px; }
     .theme-btn:hover { border-color: var(--purple); }
 
-    .hero {
-      text-align: center;
-      padding: 64px 0 34px;
-    }
+    .hero { text-align: center; padding: 64px 0 34px; }
 
     .badge {
       display: inline-flex;
@@ -253,21 +229,9 @@
       background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+ .subtitle { color: var(--muted); font-size: clamp(1rem, 2vw, 1.14rem); max-width: 660px; margin: 0 auto; }
 
-    .subtitle {
-      color: var(--muted);
-      font-size: clamp(1rem, 2vw, 1.14rem);
-      max-width: 660px;
-      margin: 0 auto;
-    }
-
-    .filters {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 28px 0 34px;
-    }
+    .filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 28px 0 34px; }
 
     .filter-btn {
       border: 1px solid var(--border);
@@ -281,39 +245,14 @@
       transition: 0.2s ease;
     }
 
-    .filter-btn.active,
-    .filter-btn:hover {
-      color: var(--text);
-      border-color: var(--blue);
-      background: var(--pill-bg);
-    }
+    .filter-btn.active, .filter-btn:hover { color: var(--text); border-color: var(--blue); background: var(--pill-bg); }
 
     .section-block { margin-bottom: 42px; }
- .section-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-    }
+    .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+    .section-title { font-size: 1.28rem; font-weight: 800; letter-spacing: -0.02em; }
+    .section-desc { color: var(--muted); font-size: 0.93rem; }
 
-    .section-title {
-      font-size: 1.28rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .section-desc {
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 18px;
-    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
 
     .card {
       --mx: 50%;
@@ -343,301 +282,61 @@
       background: radial-gradient(320px circle at var(--mx) var(--my), var(--spot), transparent 72%);
       transition: opacity 0.22s ease;
     }
-
     .card:hover::after { opacity: 1; }
-
-    .card::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 4px;
-      background: var(--grad, linear-gradient(90deg, var(--blue), var(--cyan)));
-      z-index: 1;
-    }
-
+    .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--grad, linear-gradient(90deg, var(--blue), var(--cyan))); z-index: 1; }
     .card > * { position: relative; z-index: 2; }
 
-    .card[data-accent="copywriter"] {
-      --grad: linear-gradient(90deg, var(--blue), var(--cyan));
-      --btn-bg: linear-gradient(135deg, var(--blue), var(--cyan));
-      --btn-color: #ffffff;
-      --btn-border: transparent;
-      --tag-bg: rgba(37, 99, 235, 0.11);
-      --tag-color: var(--blue);
-      --spot: rgba(8, 145, 178, 0.16);
-    }
+    .card[data-accent="copywriter"] { --grad: linear-gradient(90deg, var(--blue), var(--cyan)); --btn-bg: linear-gradient(135deg, var(--blue), var(--cyan)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(37, 99, 235, 0.11); --tag-color: var(--blue); --spot: rgba(8, 145, 178, 0.16); }
+    .card[data-accent="lovwall"] { --grad: linear-gradient(90deg, var(--purple), var(--pink), var(--yellow)); --btn-bg: #0f172a; --btn-color: #ffffff; --btn-border: 1px solid rgba(234, 179, 8, 0.75); --tag-bg: rgba(236, 72, 153, 0.12); --tag-color: #be185d; --spot: rgba(234, 179, 8, 0.18); }
+    .card[data-accent="contract"] { --grad: linear-gradient(90deg, var(--blue), var(--purple)); --btn-bg: linear-gradient(135deg, var(--blue), var(--purple)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(124, 58, 237, 0.12); --tag-color: var(--purple); --spot: rgba(124, 58, 237, 0.16); }
+    .card[data-accent="scontracts"] { --grad: linear-gradient(90deg, var(--cyan), var(--teal-green)); --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(5, 150, 105, 0.12); --tag-color: #047857; --spot: rgba(5, 150, 105, 0.16); }
 
-    .card[data-accent="lovwall"] {
-      --grad: linear-gradient(90deg, var(--purple), var(--pink), var(--yellow));
-      --btn-bg: #0f172a;
-      --btn-color: #ffffff;
-      --btn-border: 1px solid rgba(234, 179, 8, 0.75);
-      --tag-bg: rgba(236, 72, 153, 0.12);
-      --tag-color: #be185d;
-      --spot: rgba(234, 179, 8, 0.18);
-    }
+    [data-theme="dark"] .card[data-accent="lovwall"] { --tag-bg: rgba(244, 114, 182, 0.18); --tag-color: var(--pink); --btn-bg: #ffffff; --btn-color: #0f172a; --btn-border: 2px solid var(--yellow); }
+    [data-theme="dark"] .card[data-accent="scontracts"] { --tag-color: var(--teal-green); }
 
-    .card[data-accent="contract"] {
-      --grad: linear-gradient(90deg, var(--blue), var(--purple));
-      --btn-bg: linear-gradient(135deg, var(--blue), var(--purple));
-      --btn-color: #ffffff;
-      --btn-border: transparent;
-      --tag-bg: rgba(124, 58, 237, 0.12);
-      --tag-color: var(--purple);
-      --spot: rgba(124, 58, 237, 0.16);
-    }
-
-    .card[data-accent="scontracts"] {
-      --grad: linear-gradient(90deg, var(--cyan), var(--teal-green));
-      --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green));
-      --btn-color: #ffffff;
-      --btn-border: transparent;
-      --tag-bg: rgba(5, 150, 105, 0.12);
-      --tag-color: #047857;
-      --spot: rgba(5, 150, 105, 0.16);
-    }
-
-    [data-theme="dark"] .card[data-accent="lovwall"] {
-      --tag-bg: rgba(244, 114, 182, 0.18);
-      --tag-color: var(--pink);
-      --btn-bg: #ffffff;
-      --btn-color: #0f172a;
-      --btn-border: 2px solid var(--yellow);
-    }
-
-    [data-theme="dark"] .card[data-accent="scontracts"] {
-      --tag-color: var(--teal-green);
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      background: var(--card-hover);
-      border-color: color-mix(in srgb, var(--blue) 35%, var(--border));
-    }
-
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .tag {
-      font-size: 0.76rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--tag-bg, var(--pill-bg));
-      color: var(--tag-color, var(--blue));
-    }
-
-    .status {
-      font-size: 0.8rem;
-      color: #047857;
-      font-weight: 700;
-    }
- [data-theme="dark"] .status { color: #34d399; }
-
-    .card h3 {
-      font-size: 1.28rem;
-      margin-bottom: 8px;
-      letter-spacing: -0.02em;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .domain-hint {
-      margin-top: 10px;
-      font-size: 0.82rem;
-      color: var(--muted);
-      opacity: 0.92;
-    }
+    .card:hover { transform: translateY(-4px); background: var(--card-hover); border-color: color-mix(in srgb, var(--blue) 35%, var(--border)); }
+ .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .tag { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 999px; background: var(--tag-bg, var(--pill-bg)); color: var(--tag-color, var(--blue)); }
+    .status { font-size: 0.8rem; color: #047857; font-weight: 700; }
+    [data-theme="dark"] .status { color: #34d399; }
+    .card h3 { font-size: 1.28rem; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .domain-hint { margin-top: 10px; font-size: 0.82rem; color: var(--muted); opacity: 0.92; }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: fit-content;
-      padding: 11px 19px;
-      border-radius: 12px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: var(--btn-color, #ffffff);
-      background: var(--btn-bg, linear-gradient(135deg, var(--blue), var(--cyan)));
-      border: var(--btn-border, none);
-      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
-      transition: transform 0.15s ease, filter 0.2s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: fit-content;
+      padding: 11px 19px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 0.92rem;
+      color: var(--btn-color, #ffffff); background: var(--btn-bg, linear-gradient(135deg, var(--blue), var(--cyan)));
+      border: var(--btn-border, none); box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12); transition: transform 0.15s ease, filter 0.2s ease;
     }
+    .btn:hover { filter: brightness(1.05); transform: translateX(2px); }
 
-    .btn:hover {
-      filter: brightness(1.05);
-      transform: translateX(2px);
-    }
+    footer { border-top: 1px solid var(--border); margin-top: 48px; padding: 26px 0 38px; color: var(--muted); font-size: 0.88rem; background: color-mix(in srgb, var(--bg) 85%, transparent); }
+    .footer-grid { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-meta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .mail-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px 6px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); }
+    .mail-chip a { color: var(--blue); text-decoration: none; font-weight: 700; }
 
-    footer {
-      border-top: 1px solid var(--border);
-      margin-top: 48px;
-      padding: 26px 0 38px;
-      color: var(--muted);
-      font-size: 0.88rem;
-      background: color-mix(in srgb, var(--bg) 85%, transparent);
-    }
-
-    .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .footer-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .mail-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 10px 6px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--card);
-    }
-
-    .mail-chip a {
-      color: var(--blue);
-      text-decoration: none;
-      font-weight: 700;
-    }
-
-    .mini-btn {
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      color: var(--text);
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 6px 12px;
-      border-radius: 9px;
-      cursor: pointer;
-      transition: 0.18s ease;
-    }
-
+    .mini-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 9px; cursor: pointer; transition: 0.18s ease; }
     .mini-btn:hover { border-color: var(--blue); }
+    .mini-btn.primary { background: var(--blue); color: #ffffff; border-color: var(--blue); }
 
-    .mini-btn.primary {
-      background: var(--blue);
-      color: #ffffff;
-      border-color: var(--blue);
-    }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 60;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      background: var(--backdrop);
-      backdrop-filter: blur(6px);
-    }
-
+    .modal-backdrop { position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center; padding: 18px; background: var(--backdrop); backdrop-filter: blur(6px); }
     .modal-backdrop.open { display: flex; }
-
-    .modal {
-      width: min(480px, 100%);
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 24px;
-      box-shadow: var(--shadow);
-      animation: cardEnter 0.22s ease both;
-    }
-
-    .modal-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
+    .modal { width: min(480px, 100%); background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 24px; box-shadow: var(--shadow); animation: cardEnter 0.22s ease both; }
+    .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
     .modal-head h3 { font-size: 1.2rem; }
-
-    .close-btn {
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      color: var(--text);
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      font-size: 1.1rem;
-      cursor: pointer;
-    }
-
-    .modal-sub {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 16px;
-    }
-
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-bottom: 12px;
-    }
-
-    .field label {
-      font-size: 0.84rem;
-      font-weight: 700;
-    }
-
-    .field input,
-    .field textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 11px;
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.92rem;
-    }
-
+    .close-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); width: 34px; height: 34px; border-radius: 10px; font-size: 1.1rem; cursor: pointer; }
+    .modal-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .field label { font-size: 0.84rem; font-weight: 700; }
+    .field input, .field textarea { width: 100%; padding: 10px 12px; border-radius: 11px; border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); font-family: inherit; font-size: 0.92rem; }
     .field textarea { min-height: 110px; resize: vertical; }
-
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      margin-top: 14px;
-      flex-wrap: wrap;
-    }
- .modal-status {
-      margin-top: 10px;
-      font-size: 0.85rem;
-      color: #047857;
-      min-height: 1.2em;
-    }
-
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+    .modal-status { margin-top: 10px; font-size: 0.85rem; color: #047857; min-height: 1.2em; }
     [data-theme="dark"] .modal-status { color: #34d399; }
-
     .hidden { display: none !important; }
-
-    @media (max-width: 640px) {
+ @media (max-width: 640px) {
       .hero { padding: 46px 0 26px; }
       .nav { flex-wrap: wrap; }
       .card { padding: 20px; }
@@ -654,13 +353,14 @@
 
   <header>
     <div class="container nav">
-      <a href="#" class="brand">
+      <a href="https://www.kvvhub.com/" class="brand">
         <span class="brand-mark" aria-hidden="true">K</span>
-        <span>KovalHub</span>
+        <span>KVVHub</span>
       </a>
       <div class="controls">
+        <span class="currency-pill" id="currencyBadge">USD ($)</span>
         <div class="lang-group" role="group" aria-label="Language">
-          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="en">EN</button>
           <button class="lang-btn" data-lang="ua">UA</button>
         </div>
         <button class="theme-btn" id="themeToggle">Dark theme</button>
@@ -670,7 +370,7 @@
 
   <main class="container">
     <section class="hero">
-      <div class="badge" data-i18n="badge">KovalHub Gateway · 4 live tools</div>
+      <div class="badge" data-i18n="badge">KVVHub Gateway · 4 live tools</div>
       <h1 data-i18n="heroTitle">Direct access to your active tools</h1>
       <p class="subtitle" data-i18n="heroSub">
         Choose a service below to jump straight into copywriting, testimonials, or contract workflows.
@@ -707,7 +407,7 @@
   <footer>
     <div class="container footer-grid">
       <div class="footer-meta">
-        <span><strong style="color: var(--text);">© 2026 KovalHub</strong></span>
+        <span><strong style="color: var(--text);">© 2026 KVVHub</strong></span>
         <span data-i18n="footerNote">Gateway portal — checkout &amp; policies live on each service.</span>
       </div>
       <div class="footer-meta">
@@ -731,11 +431,11 @@
       </div>
       <p class="modal-sub" data-i18n="modalSub">
         Send a quick question about any of the four services (akruks@ukr.net).
- </p>
+      </p>
       <form id="supportForm">
         <div class="field">
           <label for="senderEmail" data-i18n="emailLabel">Your email</label>
-          <input id="senderEmail" name="email" type="email" required placeholder="name@example.com" />
+ <input id="senderEmail" name="email" type="email" required placeholder="name@example.com" />
         </div>
         <div class="field">
           <label for="senderMessage" data-i18n="msgLabel">Message</label>
@@ -810,7 +510,7 @@
 
     const I18N = {
       en: {
-        badge: "KovalHub Gateway · 4 live tools",
+        badge: "KVVHub Gateway · 4 live tools",
         heroTitle: "Direct access to your active tools",
         heroSub: "Choose a service below to jump straight into copywriting, testimonials, or contract workflows.",
         filterAll: "All projects",
@@ -818,9 +518,10 @@
         cdDesc: "Contracts & agreements",
         openBtn: "Open service →",
         statusLive: "● Live",
+        currencyBadge: "USD ($)",
         themeLight: "Light theme",
         themeDark: "Dark theme",
-        footerNote: "Gateway portal — checkout & policies live on each service.",
+        footerNote: "Gateway portal · Billing in USD outside UA — checkout & policies live on each service.",
         supportLabel: "Support:",
         copyBtn: "Copy",
         copiedBtn: "Copied!",
@@ -829,14 +530,14 @@
         modalSub: "Send a quick question about any of the four services (akruks@ukr.net).",
         emailLabel: "Your email",
         msgLabel: "Message",
- copyDraftBtn: "Copy text",
+        copyDraftBtn: "Copy text",
         draftCopied: "Draft copied to clipboard.",
-        sendBtn: "Send",
+ sendBtn: "Send",
         sentDirect: "Sent. We will reply to your email.",
         fallbackMail: "No form endpoint set yet — opened your mail app with the draft."
       },
       ua: {
-        badge: "Портал KovalHub · 4 активні сервіси",
+        badge: "Портал KVVHub · 4 активні сервіси",
         heroTitle: "Прямий доступ до активних сервісів",
         heroSub: "Оберіть потрібний інструмент, щоб перейти до текстів, відгуків або договорів.",
         filterAll: "Усі проєкти",
@@ -844,9 +545,10 @@
         cdDesc: "Договори та угоди",
         openBtn: "Відкрити сервіс →",
         statusLive: "● Працює",
+        currencyBadge: "UAH (₴)",
         themeLight: "Світла тема",
         themeDark: "Темна тема",
-        footerNote: "Портал-перехідник — оплата та політики на сайтах сервісів.",
+        footerNote: "Портал-перехідник · Для України розрахунок у гривні (UAH), оплата та політики на сайтах сервісів.",
         supportLabel: "Підтримка:",
         copyBtn: "Копіювати",
         copiedBtn: "Скопійовано!",
@@ -863,8 +565,17 @@
       }
     };
 
-    const savedLang = localStorage.getItem("kh_lang");
-    let currentLang = savedLang === "ua" ? "ua" : "en";
+    function detectDefaultLang() {
+      const saved = localStorage.getItem("kvh_lang") || localStorage.getItem("kh_lang");
+      if (saved === "ua" || saved === "en") return saved;
+
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      const langs = [navigator.language, ...(navigator.languages || [])].filter(Boolean).map(s => s.toLowerCase());
+      const isUkraine = tz === "Europe/Kyiv" || langs.some(l => l.startsWith("uk") || l.endsWith("-ua"));
+      return isUkraine ? "ua" : "en";
+    }
+
+    let currentLang = detectDefaultLang();
     let currentFilter = "all";
     let copyResetTimer = null;
 
@@ -875,6 +586,7 @@
     function render() {
       const t = tNow();
       document.documentElement.lang = currentLang === "ua" ? "uk" : "en";
+      document.getElementById("currencyBadge").textContent = t.currencyBadge;
 
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const key = el.dataset.i18n;
@@ -917,8 +629,7 @@
 
         (isLegal ? cdGrid : tcGrid).appendChild(card);
       });
-
-      document.querySelector('[data-section="textcraft"]').classList.toggle("hidden", tcGrid.children.length === 0);
+ document.querySelector('[data-section="textcraft"]').classList.toggle("hidden", tcGrid.children.length === 0);
       document.querySelector('[data-section="clausedesk"]').classList.toggle("hidden", cdGrid.children.length === 0);
 
       const theme = document.documentElement.getAttribute("data-theme");
@@ -928,10 +639,11 @@
         btn.classList.toggle("active", btn.dataset.lang === currentLang);
       });
     }
- document.querySelectorAll(".lang-btn").forEach(btn => {
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         currentLang = btn.dataset.lang;
-        localStorage.setItem("kh_lang", currentLang);
+        localStorage.setItem("kvh_lang", currentLang);
         render();
       });
     });
@@ -945,13 +657,13 @@
       });
     });
 
-    const savedTheme = localStorage.getItem("kh_theme") || "light";
+    const savedTheme = localStorage.getItem("kvh_theme") || localStorage.getItem("kh_theme") || "light";
     document.documentElement.setAttribute("data-theme", savedTheme);
 
     document.getElementById("themeToggle").addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
-      localStorage.setItem("kh_theme", next);
+      localStorage.setItem("kvh_theme", next);
       render();
     });
 
@@ -1016,14 +728,13 @@
       const email = senderEmail.value.trim();
       const message = senderMessage.value.trim();
       const sendBtn = document.getElementById("sendSupportBtn");
-
-      if (SUPPORT_ENDPOINT) {
+ if (SUPPORT_ENDPOINT) {
         sendBtn.disabled = true;
         try {
           const res = await fetch(SUPPORT_ENDPOINT, {
             method: "POST",
             headers: { "Content-Type": "application/json", "Accept": "application/json" },
-            body: JSON.stringify({ email, message, source: "KovalHub" })
+            body: JSON.stringify({ email, message, source: "KVVHub" })
           });
           if (!res.ok) throw new Error("Request failed");
           modalStatus.textContent = tNow().sentDirect;
@@ -1035,7 +746,8 @@
         }
         return;
       }
- const subject = encodeURIComponent("KovalHub Support");
+
+      const subject = encodeURIComponent("KVVHub Support");
       const body = encodeURIComponent(`From: ${email}\n\n${message}`);
       window.location.href = `mailto:akruks@ukr.net?subject=${subject}&body=${body}`;
       modalStatus.textContent = tNow().fallbackMail;
