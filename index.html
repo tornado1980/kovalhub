@@ -7,10 +7,39 @@
   <title>KVVHub — Tools for Business &amp; Creators</title>
   <meta name="description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
   <link rel="canonical" href="https://www.kvvhub.com/" />
+
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KVVHub" />
   <meta property="og:url" content="https://www.kvvhub.com/" />
   <meta property="og:title" content="KVVHub — Tools for Business &amp; Creators" />
   <meta property="og:description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="KVVHub — Tools for Business &amp; Creators" />
+  <meta name="twitter:description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.kvvhub.com/#organization",
+          "name": "KVVHub",
+          "url": "https://www.kvvhub.com/",
+          "email": "akruks@ukr.net"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.kvvhub.com/#website",
+          "url": "https://www.kvvhub.com/",
+          "name": "KVVHub",
+          "publisher": { "@id": "https://www.kvvhub.com/#organization" },
+          "inLanguage": ["en", "uk"]
+        }
+      ]
+    }
+  </script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-V69PT35FJV"></script>
@@ -65,8 +94,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
+ body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background-color: var(--bg);
       color: var(--text);
@@ -95,7 +123,7 @@
 
     .blob-1 { width: 56vw; height: 56vw; top: -8%; left: -10%; background: radial-gradient(circle, var(--blue), transparent 68%); animation: driftA 24s ease-in-out infinite alternate; }
     .blob-2 { width: 52vw; height: 52vw; top: 12%; right: -14%; background: radial-gradient(circle, var(--purple), transparent 68%); animation: driftB 29s ease-in-out infinite alternate; }
- .blob-3 { width: 58vw; height: 58vw; bottom: -18%; left: 18%; background: radial-gradient(circle, var(--pink), transparent 66%); animation: driftA 33s ease-in-out -9s infinite alternate-reverse; }
+    .blob-3 { width: 58vw; height: 58vw; bottom: -18%; left: 18%; background: radial-gradient(circle, var(--pink), transparent 66%); animation: driftA 33s ease-in-out -9s infinite alternate-reverse; }
     .blob-4 { width: 40vw; height: 40vw; top: 44%; left: 42%; background: radial-gradient(circle, var(--yellow), transparent 70%); animation: driftB 21s ease-in-out -5s infinite alternate; }
 
     @keyframes driftA {
@@ -198,8 +226,7 @@
       color: var(--text);
       box-shadow: 0 2px 8px rgba(11, 18, 32, 0.12);
     }
-
-    .theme-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); padding: 7px 14px; }
+ .theme-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); padding: 7px 14px; }
     .theme-btn:hover { border-color: var(--purple); }
 
     .hero { text-align: center; padding: 64px 0 34px; }
@@ -225,7 +252,7 @@
       letter-spacing: -0.03em;
       max-width: 820px;
       margin: 0 auto 16px;
- background: linear-gradient(120deg, var(--text) 25%, var(--blue) 62%, var(--purple) 100%);
+      background: linear-gradient(120deg, var(--text) 25%, var(--blue) 62%, var(--purple) 100%);
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -290,11 +317,11 @@
     .card[data-accent="copywriter"] { --grad: linear-gradient(90deg, var(--blue), var(--cyan)); --btn-bg: linear-gradient(135deg, var(--blue), var(--cyan)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(37, 99, 235, 0.11); --tag-color: var(--blue); --spot: rgba(8, 145, 178, 0.16); }
     .card[data-accent="lovwall"] { --grad: linear-gradient(90deg, var(--purple), var(--pink), var(--yellow)); --btn-bg: #0f172a; --btn-color: #ffffff; --btn-border: 1px solid rgba(234, 179, 8, 0.75); --tag-bg: rgba(236, 72, 153, 0.12); --tag-color: #be185d; --spot: rgba(234, 179, 8, 0.18); }
     .card[data-accent="contract"] { --grad: linear-gradient(90deg, var(--blue), var(--purple)); --btn-bg: linear-gradient(135deg, var(--blue), var(--purple)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(124, 58, 237, 0.12); --tag-color: var(--purple); --spot: rgba(124, 58, 237, 0.16); }
-    .card[data-accent="scontracts"] { --grad: linear-gradient(90deg, var(--cyan), var(--teal-green)); --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(5, 150, 105, 0.12); --tag-color: #047857; --spot: rgba(5, 150, 105, 0.16); }
+ .card[data-accent="scontracts"] { --grad: linear-gradient(90deg, var(--cyan), var(--teal-green)); --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(5, 150, 105, 0.12); --tag-color: #047857; --spot: rgba(5, 150, 105, 0.16); }
 
     [data-theme="dark"] .card[data-accent="lovwall"] { --tag-bg: rgba(244, 114, 182, 0.18); --tag-color: var(--pink); --btn-bg: #ffffff; --btn-color: #0f172a; --btn-border: 2px solid var(--yellow); }
     [data-theme="dark"] .card[data-accent="scontracts"] { --tag-color: var(--teal-green); }
- .card:hover { transform: translateY(-4px); background: var(--card-hover); border-color: color-mix(in srgb, var(--blue) 35%, var(--border)); }
+    .card:hover { transform: translateY(-4px); background: var(--card-hover); border-color: color-mix(in srgb, var(--blue) 35%, var(--border)); }
     .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
     .tag { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 999px; background: var(--tag-bg, var(--pill-bg)); color: var(--tag-color, var(--blue)); }
     .status { font-size: 0.8rem; color: #047857; font-weight: 700; }
@@ -327,13 +354,13 @@
     .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
     .modal-head h3 { font-size: 1.2rem; }
     .close-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); width: 34px; height: 34px; border-radius: 10px; font-size: 1.1rem; cursor: pointer; }
-    .modal-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+ .modal-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
     .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
     .field label { font-size: 0.84rem; font-weight: 700; }
     .field input, .field textarea { width: 100%; padding: 10px 12px; border-radius: 11px; border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); font-family: inherit; font-size: 0.92rem; }
     .field textarea { min-height: 110px; resize: vertical; }
     .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
- .modal-status { margin-top: 10px; font-size: 0.85rem; color: #047857; min-height: 1.2em; }
+    .modal-status { margin-top: 10px; font-size: 0.85rem; color: #047857; min-height: 1.2em; }
     [data-theme="dark"] .modal-status { color: #34d399; }
     .hidden { display: none !important; }
     @media (max-width: 640px) {
@@ -417,7 +444,7 @@
       <div class="footer-meta">
         <div class="mail-chip">
           <span data-i18n="supportLabel">Support:</span>
-          <a href="mailto:akruks@ukr.net" id="supportMail">akruks@ukr.net</a>
+ <a href="mailto:akruks@ukr.net" id="supportMail">akruks@ukr.net</a>
           <button class="mini-btn" type="button" id="copyMailBtn" data-i18n="copyBtn">Copy</button>
         </div>
         <button class="mini-btn primary" type="button" id="openSupportModal" data-i18n="contactBtn">
@@ -431,7 +458,7 @@
     <div class="modal">
       <div class="modal-head">
         <h3 id="modalTitle" data-i18n="modalTitle">Message support</h3>
- <button class="close-btn" type="button" id="closeSupportModal" aria-label="Close">×</button>
+        <button class="close-btn" type="button" id="closeSupportModal" aria-label="Close">×</button>
       </div>
       <p class="modal-sub" data-i18n="modalSub">
         Send a quick question about any of the four services (akruks@ukr.net).
@@ -515,7 +542,7 @@
     const I18N = {
       en: {
         badge: "KVVHub Gateway · 4 live tools",
-        heroTitle: "Direct access to your active tools",
+ heroTitle: "Direct access to your active tools",
         heroSub: "Choose a service below to jump straight into copywriting, testimonials, or contract workflows.",
         filterAll: "All projects",
         tcDesc: "Copywriting & customer proof",
@@ -526,7 +553,7 @@
         themeLight: "Light theme",
         themeDark: "Dark theme",
         footerNote: "Gateway portal · Billing in USD outside UA — checkout & policies live on each service.",
- supportLabel: "Support:",
+        supportLabel: "Support:",
         copyBtn: "Copy",
         copiedBtn: "Copied!",
         contactBtn: "Contact support",
@@ -605,7 +632,7 @@
       const filtered = PROJECTS.filter(p => currentFilter === "all" || p.group === currentFilter);
 
       filtered.forEach((p, idx) => {
-        const isLegal = p.group === "clausedesk";
+ const isLegal = p.group === "clausedesk";
         const card = document.createElement("article");
         card.className = "card";
         card.dataset.accent = p.accent;
@@ -624,7 +651,7 @@
             ${t.openBtn}
           </a>
         `;
- card.addEventListener("pointermove", e => {
+        card.addEventListener("pointermove", e => {
           const rect = card.getBoundingClientRect();
           card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
           card.style.setProperty("--my", `${e.clientY - rect.top}px`);
@@ -712,8 +739,7 @@
       supportModal.classList.add("open");
       senderEmail.focus();
     });
-
-    document.getElementById("closeSupportModal").addEventListener("click", closeModal);
+ document.getElementById("closeSupportModal").addEventListener("click", closeModal);
     supportModal.addEventListener("click", e => {
       if (e.target === supportModal) closeModal();
     });
@@ -726,7 +752,8 @@
       await copyText(draft);
       modalStatus.textContent = tNow().draftCopied;
     });
- document.getElementById("supportForm").addEventListener("submit", async e => {
+
+    document.getElementById("supportForm").addEventListener("submit", async e => {
       e.preventDefault();
       const email = senderEmail.value.trim();
       const message = senderMessage.value.trim();
