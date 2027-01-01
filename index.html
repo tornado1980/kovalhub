@@ -13,10 +13,14 @@
   <meta property="og:url" content="https://www.kvvhub.com/" />
   <meta property="og:title" content="KVVHub — Tools for Business &amp; Creators" />
   <meta property="og:description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+  <meta property="og:image" content="https://www.kvvhub.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="KVVHub — Tools for Business &amp; Creators" />
   <meta name="twitter:description" content="Gateway to KVVHub tools: AI Commerce Copywriter, LovWall, AI Freelance Contract, and S Contracts." />
+  <meta name="twitter:image" content="https://www.kvvhub.com/og-image.png" />
 
   <script type="application/ld+json">
     {
@@ -92,9 +96,8 @@
       --ambient-opacity: 0.34;
       --backdrop: rgba(3, 6, 14, 0.68);
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
- body {
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background-color: var(--bg);
       color: var(--text);
@@ -220,13 +223,12 @@
       cursor: pointer;
       transition: 0.2s ease;
     }
-
-    .lang-btn.active {
+ .lang-btn.active {
       background: var(--card);
       color: var(--text);
       box-shadow: 0 2px 8px rgba(11, 18, 32, 0.12);
     }
- .theme-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); padding: 7px 14px; }
+    .theme-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); padding: 7px 14px; }
     .theme-btn:hover { border-color: var(--purple); }
 
     .hero { text-align: center; padding: 64px 0 34px; }
@@ -316,8 +318,8 @@
 
     .card[data-accent="copywriter"] { --grad: linear-gradient(90deg, var(--blue), var(--cyan)); --btn-bg: linear-gradient(135deg, var(--blue), var(--cyan)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(37, 99, 235, 0.11); --tag-color: var(--blue); --spot: rgba(8, 145, 178, 0.16); }
     .card[data-accent="lovwall"] { --grad: linear-gradient(90deg, var(--purple), var(--pink), var(--yellow)); --btn-bg: #0f172a; --btn-color: #ffffff; --btn-border: 1px solid rgba(234, 179, 8, 0.75); --tag-bg: rgba(236, 72, 153, 0.12); --tag-color: #be185d; --spot: rgba(234, 179, 8, 0.18); }
-    .card[data-accent="contract"] { --grad: linear-gradient(90deg, var(--blue), var(--purple)); --btn-bg: linear-gradient(135deg, var(--blue), var(--purple)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(124, 58, 237, 0.12); --tag-color: var(--purple); --spot: rgba(124, 58, 237, 0.16); }
- .card[data-accent="scontracts"] { --grad: linear-gradient(90deg, var(--cyan), var(--teal-green)); --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(5, 150, 105, 0.12); --tag-color: #047857; --spot: rgba(5, 150, 105, 0.16); }
+ .card[data-accent="contract"] { --grad: linear-gradient(90deg, var(--blue), var(--purple)); --btn-bg: linear-gradient(135deg, var(--blue), var(--purple)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(124, 58, 237, 0.12); --tag-color: var(--purple); --spot: rgba(124, 58, 237, 0.16); }
+    .card[data-accent="scontracts"] { --grad: linear-gradient(90deg, var(--cyan), var(--teal-green)); --btn-bg: linear-gradient(135deg, var(--cyan), var(--teal-green)); --btn-color: #ffffff; --btn-border: transparent; --tag-bg: rgba(5, 150, 105, 0.12); --tag-color: #047857; --spot: rgba(5, 150, 105, 0.16); }
 
     [data-theme="dark"] .card[data-accent="lovwall"] { --tag-bg: rgba(244, 114, 182, 0.18); --tag-color: var(--pink); --btn-bg: #ffffff; --btn-color: #0f172a; --btn-border: 2px solid var(--yellow); }
     [data-theme="dark"] .card[data-accent="scontracts"] { --tag-color: var(--teal-green); }
@@ -352,9 +354,9 @@
     .modal-backdrop.open { display: flex; }
     .modal { width: min(480px, 100%); background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 24px; box-shadow: var(--shadow); animation: cardEnter 0.22s ease both; }
     .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
-    .modal-head h3 { font-size: 1.2rem; }
+ .modal-head h3 { font-size: 1.2rem; }
     .close-btn { border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); width: 34px; height: 34px; border-radius: 10px; font-size: 1.1rem; cursor: pointer; }
- .modal-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+    .modal-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
     .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
     .field label { font-size: 0.84rem; font-weight: 700; }
     .field input, .field textarea { width: 100%; padding: 10px 12px; border-radius: 11px; border: 1px solid var(--border); background: var(--bg-soft); color: var(--text); font-family: inherit; font-size: 0.92rem; }
@@ -439,12 +441,12 @@
     <div class="container footer-grid">
       <div class="footer-meta">
         <span><strong style="color: var(--text);">© 2026 KVVHub</strong></span>
-        <span data-i18n="footerNote">Gateway portal — checkout &amp; policies live on each service.</span>
+ <span data-i18n="footerNote">Gateway portal — checkout &amp; policies live on each service.</span>
       </div>
       <div class="footer-meta">
         <div class="mail-chip">
           <span data-i18n="supportLabel">Support:</span>
- <a href="mailto:akruks@ukr.net" id="supportMail">akruks@ukr.net</a>
+          <a href="mailto:akruks@ukr.net" id="supportMail">akruks@ukr.net</a>
           <button class="mini-btn" type="button" id="copyMailBtn" data-i18n="copyBtn">Copy</button>
         </div>
         <button class="mini-btn primary" type="button" id="openSupportModal" data-i18n="contactBtn">
@@ -538,16 +540,15 @@
         }
       }
     ];
-
-    const I18N = {
+ const I18N = {
       en: {
         badge: "KVVHub Gateway · 4 live tools",
- heroTitle: "Direct access to your active tools",
+        heroTitle: "Direct access to your active tools",
         heroSub: "Choose a service below to jump straight into copywriting, testimonials, or contract workflows.",
         filterAll: "All projects",
         tcDesc: "Copywriting & customer proof",
         cdDesc: "Contracts & agreements",
-        openBtn: "Open service →",
+        openBtn: "Open service ->",
         statusLive: "● Live",
         currencyBadge: "USD ($)",
         themeLight: "Light theme",
@@ -574,7 +575,7 @@
         filterAll: "Усі проєкти",
         tcDesc: "Тексти та відгуки клієнтів",
         cdDesc: "Договори та угоди",
-        openBtn: "Відкрити сервіс →",
+        openBtn: "Відкрити сервіс ->",
         statusLive: "● Працює",
         currencyBadge: "UAH (₴)",
         themeLight: "Світла тема",
@@ -630,14 +631,13 @@
       cdGrid.innerHTML = "";
 
       const filtered = PROJECTS.filter(p => currentFilter === "all" || p.group === currentFilter);
-
-      filtered.forEach((p, idx) => {
- const isLegal = p.group === "clausedesk";
+ filtered.forEach((p, idx) => {
+        const isLegal = p.group === "clausedesk";
         const card = document.createElement("article");
         card.className = "card";
         card.dataset.accent = p.accent;
         card.style.animationDelay = `${idx * 65}ms`;
-        card.innerHTML =` 
+        card.innerHTML = ` 
           <div>
             <div class="card-top">
               <span class="tag">${p.tag}</span>
@@ -733,13 +733,12 @@
       supportModal.classList.remove("open");
       modalStatus.textContent = "";
     }
-
-    document.getElementById("openSupportModal").addEventListener("click", () => {
+ document.getElementById("openSupportModal").addEventListener("click", () => {
       modalStatus.textContent = "";
       supportModal.classList.add("open");
       senderEmail.focus();
     });
- document.getElementById("closeSupportModal").addEventListener("click", closeModal);
+    document.getElementById("closeSupportModal").addEventListener("click", closeModal);
     supportModal.addEventListener("click", e => {
       if (e.target === supportModal) closeModal();
     });
